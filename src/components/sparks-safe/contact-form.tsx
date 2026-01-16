@@ -10,7 +10,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../ui/card';
 import { useToast } from '@/hooks/use-toast';
-import type { Service } from '@/lib/data';
+import { services } from '@/lib/data';
 
 const formSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
@@ -20,11 +20,7 @@ const formSchema = z.object({
   description: z.string().min(10, { message: 'Please describe your issue in at least 10 characters.' }),
 });
 
-type ContactFormProps = {
-  services: Service[];
-};
-
-export default function ContactForm({ services }: ContactFormProps) {
+export default function ContactForm() {
   const { toast } = useToast();
 
   const form = useForm<z.infer<typeof formSchema>>({

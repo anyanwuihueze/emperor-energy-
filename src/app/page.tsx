@@ -5,7 +5,6 @@ import DiagnosisTool from '@/components/sparks-safe/diagnosis-tool';
 import TechnicianLocator from '@/components/sparks-safe/technician-locator';
 import ContactForm from '@/components/sparks-safe/contact-form';
 import Footer from '@/components/sparks-safe/footer';
-import { services } from '@/lib/data';
 
 export default function Home() {
   return (
@@ -16,7 +15,7 @@ export default function Home() {
         <Services />
         <DiagnosisTool />
         <TechnicianLocator />
-        <ContactForm services={services} />
+        <ContactForm />
       </main>
       <Footer />
     </div>

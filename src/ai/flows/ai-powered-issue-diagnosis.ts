@@ -27,6 +27,7 @@ export async function diagnoseIssue(input: IssueDiagnosisInput): Promise<IssueDi
 
 const prompt = ai.definePrompt({
   name: 'issueDiagnosisPrompt',
+  model: 'googleai/gemini-2.5-flash',
   input: {schema: IssueDiagnosisInputSchema},
   output: {schema: IssueDiagnosisOutputSchema},
   prompt: `You are an AI assistant that helps diagnose AC and electrical issues based on user descriptions.
