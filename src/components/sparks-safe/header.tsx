@@ -36,7 +36,7 @@ export default function Header() {
             Contact
           </Link>
         </nav>
-        <Button asChild>
+        <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
           <Link href="#contact">Book an Appointment</Link>
         </Button>
       </div>

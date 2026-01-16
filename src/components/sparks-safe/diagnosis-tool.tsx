@@ -64,7 +64,7 @@ export default function DiagnosisTool() {
                 />
               </CardContent>
               <CardFooter>
-                <Button type="submit" disabled={isLoading || !issueDescription.trim()} className="bg-accent text-accent-foreground hover:bg-accent/90">
+                <Button type="submit" disabled={isLoading || !issueDescription.trim()}>
                   {isLoading ? (
                     <>
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
