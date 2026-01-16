@@ -67,3 +67,35 @@ export const technicians: Technician[] = [
     available: true,
   },
 ];
+
+export type Testimonial = {
+  id: string;
+  quote: string;
+  name: string;
+  title: string;
+  avatarImageId: string;
+};
+
+export const testimonials: Testimonial[] = [
+  {
+    id: 'testimonial-1',
+    quote: "SparkSafe's technician was incredibly professional and fixed my AC unit in no time. I was impressed by their efficiency and upfront pricing. Highly recommended!",
+    name: 'Sarah L.',
+    title: 'Homeowner',
+    avatarImageId: 'testimonial-avatar-1',
+  },
+  {
+    id: 'testimonial-2',
+    quote: "I had a complex electrical issue that other companies couldn't solve. The team at SparkSafe diagnosed and repaired it flawlessly. Their expertise is unmatched.",
+    name: 'Michael B.',
+    title: 'Business Owner',
+    avatarImageId: 'testimonial-avatar-2',
+  },
+  {
+    id: 'testimonial-3',
+    quote: 'The AI diagnosis tool was surprisingly accurate! It helped me understand the problem before the technician even arrived. A very modern and helpful service.',
+    name: 'Emily K.',
+    title: 'Apartment Renter',
+    avatarImageId: 'testimonial-avatar-3',
+  },
+];

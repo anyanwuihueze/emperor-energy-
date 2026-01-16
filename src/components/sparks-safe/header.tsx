@@ -1,5 +1,6 @@
 import { Zap } from 'lucide-react';
 import Link from 'next/link';
+import { Button } from '@/components/ui/button';
 
 export default function Header() {
   return (
@@ -9,7 +10,7 @@ export default function Header() {
           <Zap className="h-6 w-6 text-primary" />
           <span className="font-headline font-bold text-lg">SparkSafe</span>
         </Link>
-        <nav className="flex items-center gap-6 text-sm">
+        <nav className="flex items-center gap-6 text-sm flex-1">
           <Link
             href="#services"
             className="transition-colors hover:text-foreground/80 text-foreground/60"
@@ -35,6 +36,9 @@ export default function Header() {
             Contact
           </Link>
         </nav>
+        <Button asChild>
+          <Link href="#contact">Book an Appointment</Link>
+        </Button>
       </div>
     </header>
   );
