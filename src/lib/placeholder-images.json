@@ -2,44 +2,26 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "Technician working on an electrical panel in a clean environment",
-      "imageUrl": "https://images.pexels.com/photos/8154944/pexels-photo-8154944.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop",
-      "imageHint": "technician working"
-    },
-    {
-      "id": "testimonial-avatar-1",
-      "description": "Professional Nigerian woman smiling",
-      "imageUrl": "https://images.pexels.com/photos/3785079/pexels-photo-3785079.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
-      "imageHint": "professional african woman"
-    },
-    {
-      "id": "testimonial-avatar-2",
-      "description": "Professional Nigerian man in business attire",
-      "imageUrl": "https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
-      "imageHint": "professional african man"
-    },
-    {
-      "id": "testimonial-avatar-3",
-      "description": "Professional Nigerian woman smiling warmly",
-      "imageUrl": "https://images.pexels.com/photos/8730894/pexels-photo-8730894.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
-      "imageHint": "professional african woman smiling"
+      "description": "Technician working on a modern electrical panel",
+      "imageUrl": "https://images.pexels.com/photos/5794711/pexels-photo-5794711.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop",
+      "imageHint": "technician electrical"
     },
     {
       "id": "work-generator-repair",
-      "description": "Industrial generator equipment for power generation",
-      "imageUrl": "https://images.pexels.com/photos/414837/pexels-photo-414837.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
-      "imageHint": "generator power equipment"
+      "description": "A clean, modern standby power generator",
+      "imageUrl": "https://images.pexels.com/photos/17696417/pexels-photo-17696417/free-photo-of-a-large-generator-is-in-a-room-with-pipes.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
+      "imageHint": "power generator"
     },
     {
       "id": "work-ac-repair",
-      "description": "Air conditioning unit installation on building exterior",
-      "imageUrl": "https://images.pexels.com/photos/7031706/pexels-photo-7031706.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
-      "imageHint": "air conditioning unit"
+      "description": "A technician repairing an air conditioning unit on an exterior wall",
+      "imageUrl": "https://images.pexels.com/photos/585419/pexels-photo-585419.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
+      "imageHint": "ac repair"
     },
     {
       "id": "work-fridge-repair",
-      "description": "Modern refrigerator with fresh food storage",
-      "imageUrl": "https://images.pexels.com/photos/2255935/pexels-photo-2255935.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
+      "description": "An open and modern stainless steel refrigerator",
+      "imageUrl": "https://images.pexels.com/photos/7754753/pexels-photo-7754753.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
       "imageHint": "refrigerator appliance"
     }
   ]

@@ -1,8 +1,6 @@
-import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import { testimonials } from '@/lib/data';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Star } from 'lucide-react';
 
 export default function Testimonials() {
@@ -24,33 +22,20 @@ export default function Testimonials() {
         >
           <CarouselContent>
             {testimonials.map((testimonial) => {
-              const avatarImage = PlaceHolderImages.find(p => p.id === testimonial.avatarImageId);
               return (
               <CarouselItem key={testimonial.id} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1 h-full">
                   <Card className="flex flex-col justify-between h-full">
-                    <CardContent className="pt-6">
-                      <div className="flex space-x-1 text-accent mb-4">
-                        {[...Array(5)].map((_, i) => <Star key={i} className="h-5 w-5 fill-current" />)}
-                      </div>
-                      <p className="text-muted-foreground italic">"{testimonial.quote}"</p>
-                    </CardContent>
-                    <CardHeader className="flex-row items-center gap-4">
-                      {avatarImage && (
-                        <Image
-                          src={avatarImage.imageUrl}
-                          alt={`Avatar of ${testimonial.name}`}
-                          width={56}
-                          height={56}
-                          className="rounded-full object-cover aspect-square"
-                          data-ai-hint={avatarImage.imageHint}
-                        />
-                      )}
-                      <div>
+                    <CardHeader>
+                        <div className="flex space-x-1 text-accent mb-2">
+                            {[...Array(5)].map((_, i) => <Star key={i} className="h-5 w-5 fill-current" />)}
+                        </div>
                         <CardTitle className="text-base font-bold">{testimonial.name}</CardTitle>
                         <p className="text-sm text-muted-foreground">{testimonial.title}</p>
-                      </div>
                     </CardHeader>
+                    <CardContent className="pt-0">
+                      <p className="text-muted-foreground italic">"{testimonial.quote}"</p>
+                    </CardContent>
                   </Card>
                 </div>
               </CarouselItem>

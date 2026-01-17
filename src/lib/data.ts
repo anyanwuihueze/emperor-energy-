@@ -73,7 +73,6 @@ export type Testimonial = {
   quote: string;
   name: string;
   title: string;
-  avatarImageId: string;
 };
 
 export const testimonials: Testimonial[] = [
@@ -82,20 +81,17 @@ export const testimonials: Testimonial[] = [
     quote: "Emperor Energy's technician was incredibly professional and fixed my generator in no time. I was impressed by their efficiency and fair pricing. Highly recommended!",
     name: 'Funke Akindele',
     title: 'Homeowner, Lekki',
-    avatarImageId: 'testimonial-avatar-1',
   },
   {
     id: 'testimonial-2',
     quote: "I had a complex electrical issue at my office that other companies couldn't solve. The team at Emperor Energy diagnosed and repaired it flawlessly. Their expertise is unmatched.",
     name: 'Emeka Okafor',
     title: 'Business Owner, Ikeja',
-    avatarImageId: 'testimonial-avatar-2',
   },
   {
     id: 'testimonial-3',
     quote: 'The AI diagnosis tool was surprisingly accurate! It helped me understand the problem with my AC before the technician even arrived. A very modern and helpful service.',
     name: 'Halima Abubakar',
     title: 'Facility Manager, VI',
-    avatarImageId: 'testimonial-avatar-3',
   },
 ];
