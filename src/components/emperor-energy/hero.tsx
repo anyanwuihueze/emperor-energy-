@@ -34,8 +34,8 @@ export default function Hero() {
                 {serviceBubbles.map((bubble, index) => (
                     <div 
                       key={index} 
-                      className="flex items-center gap-3 bg-black/40 backdrop-blur-sm border border-white/20 rounded-full py-2 px-4 shadow-lg"
-                      style={{ animation: `fadeInUp 0.5s ease-out ${index * 0.1 + 0.2}s forwards`, opacity: 0 }}
+                      className="flex items-center gap-3 bg-black/40 backdrop-blur-sm border border-white/20 rounded-full py-2 px-4 shadow-lg opacity-0 animate-fadeInUp"
+                      style={{ animationDelay: `${index * 0.1 + 0.2}s` }}
                     >
                         <div className="bg-white/10 p-2 rounded-full">
                             <bubble.icon className="h-5 w-5 text-accent" />
@@ -62,18 +62,6 @@ export default function Hero() {
             </div>
         </div>
       </div>
-      <style jsx>{`
-        @keyframes fadeInUp {
-          from {
-            opacity: 0;
-            transform: translateY(20px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-      `}</style>
     </section>
   );
 }
