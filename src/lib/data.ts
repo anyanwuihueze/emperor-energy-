@@ -1,4 +1,4 @@
-import { AirVent, CircuitBoard, Wrench, Snowflake, type LucideIcon } from 'lucide-react';
+import { AirVent, CircuitBoard, Wrench, Snowflake, Sun, type LucideIcon } from 'lucide-react';
 
 export type Service = {
   id: string;
@@ -31,6 +31,12 @@ export const services: Service[] = [
     title: 'Electrical Services',
     description: 'Safe and certified wiring, fixture installation, and fault finding.',
     icon: CircuitBoard,
+  },
+  {
+    id: 'solar-installation',
+    title: 'Solar Installation',
+    description: 'Professional installation of solar panels for sustainable energy.',
+    icon: Sun,
   },
 ];
 

@@ -2,15 +2,15 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "Technician working on a solar panel installation",
-      "imageUrl": "https://ik.imagekit.io/zz9geftom/solar%20elect.jfif",
-      "imageHint": "technician solar"
+      "description": "A handyman with tools ready to work",
+      "imageUrl": "https://ik.imagekit.io/zz9geftom/handy%20mand.jpg",
+      "imageHint": "handyman tools"
     },
     {
       "id": "work-generator-repair",
-      "description": "Technician working on electrical wiring",
-      "imageUrl": "https://ik.imagekit.io/zz9geftom/solar%20elect%202.jfif",
-      "imageHint": "electrical work"
+      "description": "A technician repairing a power generator",
+      "imageUrl": "https://ik.imagekit.io/zz9geftom/gen%20repair.webp",
+      "imageHint": "generator repair"
     },
     {
       "id": "work-ac-repair",
@@ -23,6 +23,12 @@
       "description": "A technician repairing a refrigerator",
       "imageUrl": "https://ik.imagekit.io/zz9geftom/fridge%20repair.jpg",
       "imageHint": "fridge repair"
+    },
+    {
+      "id": "work-solar-installation",
+      "description": "Technician working on electrical wiring for a solar installation",
+      "imageUrl": "https://ik.imagekit.io/zz9geftom/solar%20elect%202.jfif",
+      "imageHint": "solar installation"
     }
   ]
 }
