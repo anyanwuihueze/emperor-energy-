@@ -1,12 +1,11 @@
-import Header from '@/components/sparks-safe/header';
-import Hero from '@/components/sparks-safe/hero';
-import Services from '@/components/sparks-safe/services';
-import WhyChooseUs from '@/components/sparks-safe/why-choose-us';
-import Testimonials from '@/components/sparks-safe/testimonials';
-import DiagnosisTool from '@/components/sparks-safe/diagnosis-tool';
-import TechnicianLocator from '@/components/sparks-safe/technician-locator';
-import ContactForm from '@/components/sparks-safe/contact-form';
-import Footer from '@/components/sparks-safe/footer';
+import Header from '@/components/emperor-energy/header';
+import Hero from '@/components/emperor-energy/hero';
+import Services from '@/components/emperor-energy/services';
+import OurWork from '@/components/emperor-energy/our-work';
+import Testimonials from '@/components/emperor-energy/testimonials';
+import DiagnosisTool from '@/components/emperor-energy/diagnosis-tool';
+import ContactForm from '@/components/emperor-energy/contact-form';
+import Footer from '@/components/emperor-energy/footer';
 
 export default function Home() {
   return (
@@ -15,10 +14,9 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <Services />
-        <WhyChooseUs />
+        <OurWork />
         <Testimonials />
         <DiagnosisTool />
-        <TechnicianLocator />
         <ContactForm />
       </main>
       <Footer />

@@ -2,27 +2,45 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "A modern home interior with stylish lighting",
-      "imageUrl": "https://images.unsplash.com/photo-1600210492493-0946911123ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBpbnRlcmlvcnxlbnwwfHx8fDE3Njg0MjY3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "modern interior"
+      "description": "Electrical power lines against a sunset sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=1080&auto=format&fit=crop",
+      "imageHint": "power lines"
     },
     {
       "id": "testimonial-avatar-1",
-      "description": "Portrait of a smiling woman",
-      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2ODQ2NDM4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "woman portrait"
+      "description": "Portrait of a smiling Nigerian woman",
+      "imageUrl": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?q=80&w=1080&auto=format&fit=crop",
+      "imageHint": "nigerian woman"
     },
     {
       "id": "testimonial-avatar-2",
-      "description": "Portrait of a smiling man",
-      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg0ODUwMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "man portrait"
+      "description": "Portrait of a smiling African man",
+      "imageUrl": "https://images.unsplash.com/photo-1615109398623-88346a601842?q=80&w=1080&auto=format&fit=crop",
+      "imageHint": "african man"
     },
     {
       "id": "testimonial-avatar-3",
-      "description": "Portrait of a person",
-      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg0NTYzODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "description": "Portrait of a smiling African woman",
+      "imageUrl": "https://images.unsplash.com/photo-1534126511673-b6899657816a?q=80&w=1080&auto=format&fit=crop",
+      "imageHint": "african woman"
+    },
+    {
+      "id": "work-generator-repair",
+      "description": "A yellow and black power generator.",
+      "imageUrl": "https://images.unsplash.com/photo-1593121174252-473cc231d723?q=80&w=1080&auto=format&fit=crop",
+      "imageHint": "power generator"
+    },
+    {
+      "id": "work-ac-repair",
+      "description": "An air conditioning unit mounted on a wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1628040441427-052470732a3d?q=80&w=1080&auto=format&fit=crop",
+      "imageHint": "ac unit"
+    },
+    {
+      "id": "work-fridge-repair",
+      "description": "The inside of an open refrigerator.",
+      "imageUrl": "https://images.unsplash.com/photo-1616428799464-90f77253509b?q=80&w=1080&auto=format&fit=crop",
+      "imageHint": "open refrigerator"
     }
   ]
 }

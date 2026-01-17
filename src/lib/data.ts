@@ -1,4 +1,4 @@
-import { AirVent, CircuitBoard, Wrench, ShieldCheck, type LucideIcon } from 'lucide-react';
+import { AirVent, CircuitBoard, Wrench, Snowflake, type LucideIcon } from 'lucide-react';
 
 export type Service = {
   id: string;
@@ -9,28 +9,28 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    id: 'ac-repair',
-    title: 'AC Repair',
-    description: 'Fast and reliable air conditioning repair to keep you cool.',
+    id: 'generator-repair',
+    title: 'Generator Repair',
+    description: 'Reliable repair and maintenance for all major generator brands.',
     icon: Wrench,
   },
   {
-    id: 'ac-installation',
-    title: 'AC Installation',
-    description: 'Professional installation of all major AC unit brands.',
+    id: 'ac-repair',
+    title: 'AC Repair & Installation',
+    description: 'Expert installation and repair of split and window AC units.',
     icon: AirVent,
   },
   {
-    id: 'electrical-wiring',
-    title: 'Electrical Wiring',
-    description: 'Safe and certified residential and commercial wiring.',
-    icon: CircuitBoard,
+    id: 'refrigerator-repair',
+    title: 'Refrigerator Repair',
+    description: 'Fast and effective repairs for domestic and commercial fridges.',
+    icon: Snowflake,
   },
   {
-    id: 'safety-inspection',
-    title: 'Safety Inspection',
-    description: 'Comprehensive electrical safety inspections for your peace of mind.',
-    icon: ShieldCheck,
+    id: 'electrical-services',
+    title: 'Electrical Services',
+    description: 'Safe and certified wiring, fixture installation, and fault finding.',
+    icon: CircuitBoard,
   },
 ];
 
@@ -79,23 +79,23 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     id: 'testimonial-1',
-    quote: "SparkSafe's technician was incredibly professional and fixed my AC unit in no time. I was impressed by their efficiency and upfront pricing. Highly recommended!",
-    name: 'Sarah L.',
-    title: 'Homeowner',
+    quote: "Emperor Energy's technician was incredibly professional and fixed my generator in no time. I was impressed by their efficiency and fair pricing. Highly recommended!",
+    name: 'Chioma Adebayo',
+    title: 'Homeowner, Lekki',
     avatarImageId: 'testimonial-avatar-1',
   },
   {
     id: 'testimonial-2',
-    quote: "I had a complex electrical issue that other companies couldn't solve. The team at SparkSafe diagnosed and repaired it flawlessly. Their expertise is unmatched.",
-    name: 'Michael B.',
-    title: 'Business Owner',
+    quote: "I had a complex electrical issue at my office that other companies couldn't solve. The team at Emperor Energy diagnosed and repaired it flawlessly. Their expertise is unmatched.",
+    name: 'Tunde Okoro',
+    title: 'Small Business Owner, Ikeja',
     avatarImageId: 'testimonial-avatar-2',
   },
   {
     id: 'testimonial-3',
-    quote: 'The AI diagnosis tool was surprisingly accurate! It helped me understand the problem before the technician even arrived. A very modern and helpful service.',
-    name: 'Emily K.',
-    title: 'Apartment Renter',
+    quote: 'The AI diagnosis tool was surprisingly accurate! It helped me understand the problem with my AC before the technician even arrived. A very modern and helpful service.',
+    name: 'Aisha Ibrahim',
+    title: 'Facility Manager, VI',
     avatarImageId: 'testimonial-avatar-3',
   },
 ];

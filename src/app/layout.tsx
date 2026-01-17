@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'SparkSafe',
+  title: 'Emperor Energy Solutions',
   description: 'Your reliable partner for AC and electrical services.',
 };
 
