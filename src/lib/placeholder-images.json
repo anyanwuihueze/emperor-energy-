@@ -8,21 +8,21 @@
     },
     {
       "id": "testimonial-avatar-1",
-      "description": "Portrait of a smiling Nigerian woman",
-      "imageUrl": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?q=80&w=1080&auto=format&fit=crop",
+      "description": "Portrait of a smiling Nigerian woman in traditional attire.",
+      "imageUrl": "https://images.unsplash.com/photo-1606914707708-545dc9a85a02?q=80&w=1080&auto=format&fit=crop",
       "imageHint": "nigerian woman"
     },
     {
       "id": "testimonial-avatar-2",
-      "description": "Portrait of a smiling African man",
-      "imageUrl": "https://images.unsplash.com/photo-1615109398623-88346a601842?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "african man"
+      "description": "Portrait of a smiling Nigerian man.",
+      "imageUrl": "https://images.unsplash.com/photo-1599426372545-25964893d544?q=80&w=1080&auto=format&fit=crop",
+      "imageHint": "nigerian man"
     },
     {
       "id": "testimonial-avatar-3",
-      "description": "Portrait of a smiling African woman",
-      "imageUrl": "https://images.unsplash.com/photo-1534126511673-b6899657816a?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "african woman"
+      "description": "Portrait of a smiling Nigerian woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1605494220393-a61483461413?q=80&w=1080&auto=format&fit=crop",
+      "imageHint": "nigerian woman"
     },
     {
       "id": "work-generator-repair",
@@ -38,8 +38,8 @@
     },
     {
       "id": "work-fridge-repair",
-      "description": "The inside of an open refrigerator.",
-      "imageUrl": "https://images.unsplash.com/photo-1616428799464-90f77253509b?q=80&w=1080&auto=format&fit=crop",
+      "description": "The inside of an open refrigerator with groceries.",
+      "imageUrl": "https://images.unsplash.com/photo-1579933189035-33f2a8c30953?q=80&w=1080&auto=format&fit=crop",
       "imageHint": "open refrigerator"
     }
   ]
