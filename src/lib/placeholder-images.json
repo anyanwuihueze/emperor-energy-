@@ -2,45 +2,45 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "Electrical power lines against a sunset sky.",
-      "imageUrl": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "power lines"
+      "description": "Technician working on an electrical panel in a clean environment",
+      "imageUrl": "https://images.pexels.com/photos/8154944/pexels-photo-8154944.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop",
+      "imageHint": "technician working"
     },
     {
       "id": "testimonial-avatar-1",
-      "description": "Portrait of a smiling Nigerian woman in traditional attire.",
-      "imageUrl": "https://images.unsplash.com/photo-1606914707708-545dc9a85a02?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "nigerian woman"
+      "description": "Professional Nigerian woman smiling",
+      "imageUrl": "https://images.pexels.com/photos/3785079/pexels-photo-3785079.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+      "imageHint": "professional african woman"
     },
     {
       "id": "testimonial-avatar-2",
-      "description": "Portrait of a smiling Nigerian man.",
-      "imageUrl": "https://images.unsplash.com/photo-1599426372545-25964893d544?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "nigerian man"
+      "description": "Professional Nigerian man in business attire",
+      "imageUrl": "https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+      "imageHint": "professional african man"
     },
     {
       "id": "testimonial-avatar-3",
-      "description": "Portrait of a smiling Nigerian woman.",
-      "imageUrl": "https://images.unsplash.com/photo-1605494220393-a61483461413?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "nigerian woman"
+      "description": "Professional Nigerian woman smiling warmly",
+      "imageUrl": "https://images.pexels.com/photos/8730894/pexels-photo-8730894.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop",
+      "imageHint": "professional african woman smiling"
     },
     {
       "id": "work-generator-repair",
-      "description": "A yellow and black power generator.",
-      "imageUrl": "https://images.unsplash.com/photo-1593121174252-473cc231d723?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "power generator"
+      "description": "Industrial generator equipment for power generation",
+      "imageUrl": "https://images.pexels.com/photos/414837/pexels-photo-414837.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
+      "imageHint": "generator power equipment"
     },
     {
       "id": "work-ac-repair",
-      "description": "An air conditioning unit mounted on a wall.",
-      "imageUrl": "https://images.unsplash.com/photo-1628040441427-052470732a3d?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "ac unit"
+      "description": "Air conditioning unit installation on building exterior",
+      "imageUrl": "https://images.pexels.com/photos/7031706/pexels-photo-7031706.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
+      "imageHint": "air conditioning unit"
     },
     {
       "id": "work-fridge-repair",
-      "description": "The inside of an open refrigerator with groceries.",
-      "imageUrl": "https://images.unsplash.com/photo-1579933189035-33f2a8c30953?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "open refrigerator"
+      "description": "Modern refrigerator with fresh food storage",
+      "imageUrl": "https://images.pexels.com/photos/2255935/pexels-photo-2255935.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
+      "imageHint": "refrigerator appliance"
     }
   ]
 }
