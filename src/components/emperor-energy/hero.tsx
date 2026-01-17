@@ -31,7 +31,7 @@ export default function Hero() {
           <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
             <Link href="#contact">Schedule a Service</Link>
           </Button>
-          <Button asChild size="lg" variant="secondary">
+          <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90">
             <Link href="#diagnose">Diagnose an Issue</Link>
           </Button>
         </div>
