@@ -2,27 +2,27 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "Technician working on a modern electrical panel",
-      "imageUrl": "https://images.pexels.com/photos/5794711/pexels-photo-5794711.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop",
-      "imageHint": "technician electrical"
+      "description": "Technician working on a solar panel installation",
+      "imageUrl": "https://ik.imagekit.io/zz9geftom/solar%20elect.jfif",
+      "imageHint": "technician solar"
     },
     {
       "id": "work-generator-repair",
-      "description": "A clean, modern standby power generator",
-      "imageUrl": "https://images.pexels.com/photos/17696417/pexels-photo-17696417/free-photo-of-a-large-generator-is-in-a-room-with-pipes.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
-      "imageHint": "power generator"
+      "description": "Technician working on electrical wiring",
+      "imageUrl": "https://ik.imagekit.io/zz9geftom/solar%20elect%202.jfif",
+      "imageHint": "electrical work"
     },
     {
       "id": "work-ac-repair",
-      "description": "A technician repairing an air conditioning unit on an exterior wall",
-      "imageUrl": "https://images.pexels.com/photos/585419/pexels-photo-585419.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
-      "imageHint": "ac repair"
+      "description": "An air conditioning unit on a wall",
+      "imageUrl": "https://ik.imagekit.io/zz9geftom/Screenshot%20(687).png",
+      "imageHint": "ac unit"
     },
     {
       "id": "work-fridge-repair",
-      "description": "An open and modern stainless steel refrigerator",
-      "imageUrl": "https://images.pexels.com/photos/7754753/pexels-photo-7754753.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop",
-      "imageHint": "refrigerator appliance"
+      "description": "A technician repairing a refrigerator",
+      "imageUrl": "https://ik.imagekit.io/zz9geftom/fridge%20repair.jpg",
+      "imageHint": "fridge repair"
     }
   ]
 }
